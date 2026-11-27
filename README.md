@@ -1,49 +1,49 @@
-# Bonjour, je suis Farah Baaziz 👋
+# Hello, I'm Farah Baaziz 👋
 
-Étudiante en deuxième année de **Master Data Science à l'ISIMA** (Mahdia, Tunisie), diplômée d'une licence en sciences informatiques (génie logiciel et systèmes d'information).
+I'm a second-year **Master's student in Data Science at ISIMA** (Mahdia, Tunisia), holding a Bachelor's degree in Computer Science, specializing in Software Engineering and Information Systems.
 
-## 🎯 Ce que je recherche
+## 🎯 What I'm Looking For
 
-Un **stage de fin d'études (PFE) de 6 mois en data science et intelligence artificielle**.
+A **6-month end-of-studies internship (PFE) in Data Science and Artificial Intelligence**.
 
-## 🚀 À propos de moi
+## 🚀 About Me
 
-- Expérience en développement d'applications, automatisation de processus et extraction de données.
-- Projets de machine learning et de deep learning menés de bout en bout, de la préparation des données à l'évaluation des modèles.
-- Je compare mes modèles à des baselines simples et je vérifie leurs erreurs avant de conclure.
+- Experience in application development, process automation, and data extraction.
+- Hands-on experience with end-to-end Machine Learning and Deep Learning projects, from data preparation to model evaluation.
+- I compare my models against simple baselines and analyze their errors before drawing conclusions.
 
-## 💼 Expériences
+## 💼 Experience
 
-- **Stage de fin d'études : Tradrly, Mahdia** (01/2025 – 05/2025) : plateforme d'analyse de sentiments avec BERT, exactitude de 0,887.
-- **Stage d'été : Sascode, Les Berges du Lac** (06/2024 – 07/2024) : site web universitaire en MERN.
+- **End-of-Studies Internship: Tradrly, Mahdia** (Jan 2025 – May 2025): Developed a sentiment analysis platform using BERT, achieving an accuracy of 0.887.
+- **Summer Internship: Sascode, Les Berges du Lac** (Jun 2024 – Jul 2024): Developed a university website using the MERN stack.
 
-## 🧪 Projets
+## 🧪 Projects
 
-- **Prédiction de la dureté d'un atterrissage** (machine learning, en cours) : données de vol QAR, 2 727 vols, comparaison de 8 modèles.
-- **Agent d'irrigation intelligente** (deep learning et apprentissage par renforcement, en cours) : prévision de l'humidité du sol et décision d'irrigation.
-- **Extraction d'informations depuis des factures** (NLP, en cours) : 5 champs extraits de PDF et de scans, par règles et par LLM.
-- **Système multi-agents d'aide à la décision** (LLM) : 5 agents avec LangGraph, RAG et prévision des ventes avec LightGBM.
-- **Rapport Power BI** sur les données financières, et **analyse de ventes avec R**.
+- **Intelligent Irrigation Agent** (Deep Learning & Reinforcement Learning, ongoing): Soil moisture forecasting and intelligent irrigation decision-making using LSTM, GRU, Transformer, PPO, and DQN.
+- **Kepler Exoplanet Classification** (Machine Learning): Classification of NASA Kepler objects into confirmed planets and false positives.
+- **Invoice Information Extraction** (NLP, ongoing): Extraction of key information from PDF and scanned invoices using rule-based methods, LLMs, and OCR.
+- **Multi-Agent Decision Support System** (LLMs): Multi-agent system using LangGraph, RAG, and LightGBM for sales analysis and forecasting.
+- **Power BI Financial Data Dashboard** and **Sales Performance Analysis with R**.
 
-## 🛠️ Compétences
+## 🛠️ Skills
 
-- **Données et programmation :** Python, Pandas, NumPy, scikit-learn, R, SQL
-- **Machine learning et deep learning :** XGBoost, LightGBM, PyTorch, LSTM, Transformers, BERT
-- **IA générative :** LLM, RAG, LangGraph
-- **Apprentissage par renforcement :** PPO, DQN (Stable-Baselines3)
-- **Business intelligence :** Power BI, DAX, Power Query
-- **Outils :** Git, GitHub, Docker, Jupyter, Google Colab
+- **Data & Programming:** Python, Pandas, NumPy, scikit-learn, R, SQL
+- **Machine Learning & Deep Learning:** XGBoost, LightGBM, PyTorch, LSTM, Transformers, BERT
+- **Generative AI:** LLMs, RAG, LangGraph
+- **Reinforcement Learning:** PPO, DQN (Stable-Baselines3)
+- **Business Intelligence:** Power BI, DAX, Power Query
+- **Tools:** Git, GitHub, Docker, Jupyter, Google Colab
 
-## 🎓 Formation
+## 🎓 Education
 
-- **Master Data Science**, ISIMA (Mahdia) : 2025 – présent
-- **Licence en sciences informatiques**, ISIMA (Mahdia) : 2022 – 2025
+- **Master's Degree in Data Science**, ISIMA (Mahdia): 2025 – Present
+- **Bachelor's Degree in Computer Science**, ISIMA (Mahdia): 2022 – 2025
 
-## 🌍 Langues
+## 🌍 Languages
 
-Arabe (langue maternelle) · Français (avancé) · Anglais (intermédiaire)
+Arabic (Native) · French (Advanced) · English (Intermediate)
 
-## 📫 Me contacter
+## 📫 Contact Me
 
-- Email : farahbaa20@gmail.com
-- LinkedIn : [linkedin.com/in/farah-baaziz-190621295](https://www.linkedin.com/in/farah-baaziz-190621295)
+- Email: farahbaa20@gmail.com
+- LinkedIn: [linkedin.com/in/farah-baaziz-190621295](https://www.linkedin.com/in/farah-baaziz-190621295)
